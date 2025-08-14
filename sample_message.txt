@@ -1,0 +1,14 @@
+Secret Message for Steganography Demo
+
+This message demonstrates the capability to hide text data within images.
+
+The message contains:
+• Multiple paragraphs
+• Special characters: !@#$%^&*()
+• Numbers: 1234567890
+• Unicode symbols: 🔒 🗝️ 💾 🖼️
+
+This text will be completely invisible when hidden in the cover image,
+yet perfectly recoverable when extracted using the correct method and parameters.
+
+--- End of Secret Message ---

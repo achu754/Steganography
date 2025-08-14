@@ -1,0 +1,22 @@
+{
+  "secret_data": {
+    "user": "agent_007",
+    "mission": "Operation Steganography",
+    "coordinates": [
+      40.7128,
+      -74.006
+    ],
+    "classified": true,
+    "access_codes": [
+      "alpha",
+      "bravo",
+      "charlie"
+    ],
+    "timestamp": "2024-01-15T10:30:00Z"
+  },
+  "metadata": {
+    "encryption_level": "AES-256",
+    "steganography_method": "LSB",
+    "cover_type": "image"
+  }
+}
